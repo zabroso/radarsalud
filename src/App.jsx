@@ -96,7 +96,7 @@ export default function App() {
   return (
     <div className="app">
       <aside className="side">
-        <div className="brand"><div className="logo">L</div><div><b>LicitaFlow</b><small>Mockup · datos ficticios</small></div></div>
+        <div className="brand"><div className="logo">R</div><div><b>RadarSalud</b><small>Mockup · datos ficticios</small></div></div>
         {["Prospección", "Postulación", "Ejecución", "Configuración"].map((g) => (
           <div key={g} className="navgroup">
             <div className="navtitle">{g}</div>

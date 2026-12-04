@@ -7,6 +7,6 @@ const r = await esbuild.build({
 });
 const js = r.outputFiles.find((f) => f.path.endsWith(".js")).text;
 const css = r.outputFiles.find((f) => f.path.endsWith(".css")).text;
-const html = `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LicitaFlow — Mockup sistema de licitaciones</title><style>${css}</style></head><body><div id="root"></div><script>${js.replace(/<\/script/g, "<\\/script")}</script></body></html>`;
+const html = `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RadarSalud — Mockup sistema de licitaciones</title><style>${css}</style></head><body><div id="root"></div><script>${js.replace(/<\/script/g, "<\\/script")}</script></body></html>`;
 fs.writeFileSync("index.html", html); // en la raíz para GitHub Pages
 console.log("ok", (html.length / 1024).toFixed(0) + " KB");
